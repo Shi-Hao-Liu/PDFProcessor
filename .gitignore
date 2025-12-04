@@ -1,0 +1,8 @@
+.cursorrules
+.env*
+__pycache__/
+tools/
+.DS_Store
+output/
+venv/
+uploads/

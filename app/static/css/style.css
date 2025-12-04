@@ -1,0 +1,107 @@
+/* Custom styles for PDF Processor */
+
+/* Make footer stick to bottom */
+html {
+    position: relative;
+    min-height: 100%;
+}
+
+body {
+    margin-bottom: 60px; /* Height of the footer */
+}
+
+.footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 60px;
+}
+
+/* Card styles */
+.card {
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+    background-color: #f8f9fa;
+}
+
+/* File list styles */
+#sortableFiles .list-group-item {
+    cursor: move;
+    user-select: none;
+}
+
+#sortableFiles .list-group-item:hover {
+    background-color: #f8f9fa;
+}
+
+/* Loading modal styles */
+.modal-content {
+    border-radius: 10px;
+}
+
+.spinner-border {
+    width: 3rem;
+    height: 3rem;
+}
+
+/* File icons */
+.fa-file-pdf {
+    color: #dc3545;
+}
+
+.fa-grip-vertical {
+    color: #6c757d;
+    cursor: move;
+}
+
+/* Form validation styles */
+.form-control:focus {
+    border-color: #80bdff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.form-control.is-invalid:focus {
+    border-color: #dc3545;
+    box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.25);
+}
+
+/* Button hover effects */
+.btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.btn-success:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    
+    .card {
+        margin-bottom: 20px;
+    }
+}
+
+/* Help tooltips */
+[data-bs-toggle="tooltip"] {
+    cursor: help;
+}
+
+/* File list animations */
+.list-group-item {
+    transition: background-color 0.2s ease;
+}
+
+/* Drag and drop highlight */
+.sortable-ghost {
+    opacity: 0.5;
+    background-color: #e9ecef !important;
+} 
